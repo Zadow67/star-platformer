@@ -3,6 +3,7 @@
 A 2D platformer where you explore the level, collect treasures and find your way to the exit.
 
 Use wall jumps and double jumps to reach higher platforms, collect all the Diamonds and the Emerald, find the key and unlock the door to finish the level.
+
 <img width="425" height="235" alt="Screenshot 2026-10-19 215753" src="https://github.com/user-attachments/assets/e291417b-867e-4fba-815f-d5027bfcc2a5" />
 
 <img width="1904" height="902" alt="Screenshot 2026-12-05 155148" src="https://github.com/user-attachments/assets/b97e3882-c16f-4fb5-a207-9e75436f7f95" />
